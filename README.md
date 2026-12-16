@@ -68,8 +68,6 @@
 [▓▓░░░░░░░░] Banco de dados (próximo passo)
 ```
 
-## 📫 Vamos conversar?
-
 Se você está procurando estagiário ou quer trocar uma ideia sobre código, me chama no **[LinkedIn](https://www.linkedin.com/in/jordan-bicalho-699b40241/)**.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,100:0f172a&height=110&section=footer" width="100%" alt="" />
